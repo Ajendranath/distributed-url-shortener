@@ -1,7 +1,7 @@
 # URL Shortener — Production-Grade
 
 High-throughput URL shortener with Redis caching, Token-Bucket rate limiting,
-Kafka-driven analytics, and WebSocket dashboards.
+Kafka-driven analytics, and WebSocket dashboards. 
 
 ## Quick start
 
